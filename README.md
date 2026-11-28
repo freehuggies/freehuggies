@@ -2,6 +2,8 @@
 
 <span> <sub> “⠀they only exist in the dark of my room.⠀”<span> <sub> 
 
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437411_pixian_ai.png" width="100">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437411_pixian_ai.png" width="200">
+
+<br>
 
 [𝗠𝗔𝗜𝗡](https://github.com/princezammies)
