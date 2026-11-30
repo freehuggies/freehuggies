@@ -2,7 +2,7 @@
 
 <span> <sub> “⠀they only exist in the dark of my room.⠀”<span> <sub> 
 
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000437411_pixian_ai.png" width="200">
+<img align="right" src="https://file.garden/awJlyxKUoAW8oPo1/1000438244_pixian_ai.png" width="200">
 
 <br>
 
