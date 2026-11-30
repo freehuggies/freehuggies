@@ -11,3 +11,7 @@
 <br>
 
 [𝗖𝗥𝗘𝗗𝗜𝗧](https://pin.it/2xaBLJgxu)
+
+<br>
+
+[𝗗𝗜𝗦𝗖𝗢𝗥𝗗](https://discord.com/chiikawaop)
