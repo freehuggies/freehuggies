@@ -7,3 +7,7 @@
 <br>
 
 [𝗠𝗔𝗜𝗡](https://github.com/princezammies)
+
+<br>
+
+[𝗖𝗥𝗘𝗗𝗜𝗧](https://pin.it/2xaBLJgxu)
