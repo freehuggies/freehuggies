@@ -11,3 +11,6 @@
 <br>
 
 [𝗗𝗜𝗦𝗖𝗢𝗥𝗗](https://discord.com/chiikawaop)
+
+<div align="center">
+<img src="https://file.garden/awJlyxKUoAW8oPo1/1000438243_pixian_ai.png" width="100">
