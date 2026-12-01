@@ -1,6 +1,6 @@
 <div align="center">
 
-<img align="right" src="https://file.garden/awJlyxKUoAW8oPo1/1000438244_pixian_ai.png" width="200">
+<img align="right" src="https://sanimgcdn.com/u/3b8312f924b1faa2e75865515c173f83.png" width="200">
 
 <br>
 
@@ -8,11 +8,8 @@
 
 <br>
 
-[𝗖𝗥𝗘𝗗𝗜𝗧](https://pin.it/2xaBLJgxu)
+[𝗖𝗥𝗘𝗗𝗜𝗧](https://x.com/amalt93)
 
 <br>
 
 [𝗗𝗜𝗦𝗖𝗢𝗥𝗗](https://discord.com/chiikawaop)
-
-<div align="center">
-<img src="https://file.garden/awJlyxKUoAW8oPo1/1000438243_pixian_ai.png" width="100">
