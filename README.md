@@ -1,15 +1,15 @@
 <div align="center">
 
-<img align="right" src="https://sanimgcdn.com/u/3b8312f924b1faa2e75865515c173f83.png" width="200">
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-8932-gradientmap.pro.png" width="200">
 
 <br>
 
-[𝗠𝗔𝗜𝗡](https://github.com/princezammies)
+$\text{\color{#DCDBF9}૮꒰ \color{#A7CCE9}•̯́ \color{#96A6DF}༝ •̯̀\color{#8E87B8} ˵꒱\color{#3F3B5D}ა ?}$
 
-<br>
+$\text{\color{#DCDBF9}૮꒰ \color{#A7CCE9}•̯́ \color{#96A6DF}༝ •̯̀\color{#8E87B8} ˵꒱\color{#3F3B5D}ა ?}$
 
-[𝗖𝗥𝗘𝗗𝗜𝗧](https://x.com/amalt93)
+<img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-79ba-gradientmap.pro.png" width="200">
 
-<br>
+$\text{\color{#DCDBF9}૮꒰ \color{#A7CCE9}•̯́ \color{#96A6DF}༝ •̯̀\color{#8E87B8} ˵꒱\color{#3F3B5D}ა ?}$
 
-[𝗗𝗜𝗦𝗖𝗢𝗥𝗗](https://discord.com/chiikawaop)
+$\text{\color{#DCDBF9}૮꒰ \color{#A7CCE9}•̯́ \color{#96A6DF}༝ •̯̀\color{#8E87B8} ˵꒱\color{#3F3B5D}ა ?}$
