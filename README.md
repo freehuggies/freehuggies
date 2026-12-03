@@ -1,5 +1,7 @@
 <div align="center">
 
+![](https://komarev.com/ghpvc/?username=CATAL0G&color=CF7D56&label=&style=flat)
+
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-8932-gradientmap.pro.png" width="200">
 
 <br>
