@@ -8,11 +8,11 @@
   <table>
     <tr>      
       <td>
-<sub> $${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\color{#933f79}insert info} \space {\color{#b17e86} insert info} \space {\color{#e1d0a0}insert info}$$ <sub>
+<sub> $${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\color{#933f79}insert info} \space {\color{#b17e86} insert info} \space {\color{#e1d0a0}insert info}$$
 <br>
 <br>
 
-<sub> $${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\color{#933f79}insert info} \space {\color{#b17e86} insert info} \space {\color{#e1d0a0}insert info}$$ <sub>
+$${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\color{#933f79}insert info} \space {\color{#b17e86} insert info} \space {\color{#e1d0a0}insert info}$$ <sub>
 </table>
 
 <br>
