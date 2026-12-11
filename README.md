@@ -10,6 +10,7 @@ $${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\colo
       <td>
 $${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\color{#933f79}insert info} \space {\color{#b17e86} insert info} \space {\color{#e1d0a0}insert info}$$
 <br>
+<br>
 
 $${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\color{#933f79}insert info} \space {\color{#b17e86} insert info} \space {\color{#e1d0a0}insert info}$$
 </table>
