@@ -22,7 +22,6 @@ $${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\colo
 𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄ㅤ♡ㅤ𝐀𝐓𝐀𝐁𝐎𝐎𝐊ㅤ♡ㅤ𝐏𝐑𝐍𝐒𝐂𝐂
 
 <br>
-<br>
 
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-7b25-gradientmap.pro.png" width="250">
 
