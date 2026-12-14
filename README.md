@@ -24,4 +24,5 @@ insert info
 
 </details>
 
-<img src="https://file.garden/aw08Xdm52apO31hN/image-878d-gradientmap.pro.png" width="255">
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-37f5-gradientmap.pro.png" width="255">
