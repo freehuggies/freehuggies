@@ -10,3 +10,16 @@
 
 <sub> ${\color{#654f5b}\textsf{insert info}}$ ㅤㅤ ${\color{#654f5b}\textsf{insert info}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{insert info}}$ </sub>
 </table>
+
+<div align="center">
+
+[𝐀𝐓𝐀𝐁𝐎𝐎𝐊]ㅤ✧ [𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄]
+<br>
+
+<details>
+<summary><sub> ponytown awards</sub></summary>
+<br>
+
+insert info
+
+</details>
